@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-e2b0c68deb64",
+  "issued_at_utc": "2026-12-07T09:22:05Z",
+  "topic_id": "PARKINSONS-LRRK2-SNCA",
+  "project": "frontier-neuro-therapeutics",
+  "workspace": "2026-12-07-neuro-parkinsons-lrrk2-snca",
+  "pdf_filename": "PARKINSONS_LRRK2_SNCA_Translational_Audit_Preprint.pdf",
+  "pdf_sha256": "12cfd2f8f89b2ba371df40986021066a70eed5daa695f24f30882022b79306dd",
+  "pdf_bytes": 6450618,
+  "preproof_lint_passed": true,
+  "rigor_score": 96,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "codex/gpt-6.2-astra:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "cursor/grok-4.7:xhigh",
+    "independent_families": [
+      "antigravity",
+      "codex",
+      "cursor"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-neuro-parkinsons-lrrk2-snca\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (6 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"n"
+}

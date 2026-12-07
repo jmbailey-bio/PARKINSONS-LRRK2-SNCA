@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "LRRK2 ROC-GTPase Allosteric Activation Forensics (Cell 2026), Alpha-Synuclein Fibril Polymorph Divergence, Nigrostriatal-Cortical PD Transcriptomics, 39-Quarter FAERS Pharmacovigilance, and CNS-MPO Small-Molecule Hypotheses"
+message: "If you use this study, code, or datasets, please cite this preprint."
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: Independent Researcher
+version: "1.0.0"
+doi: "10.5281/zenodo.24923205"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA"
+keywords:
+  - Parkinson's disease
+  - LRRK2
+  - alpha-synuclein
+  - cryo-EM
+  - Shrake-Rupley SASA
+  - postmortem brain RNA-seq
+  - FAERS pharmacovigilance
+  - CNS MPO
+  - RDKit

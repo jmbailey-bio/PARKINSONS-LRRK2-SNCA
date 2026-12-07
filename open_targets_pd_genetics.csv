@@ -1,0 +1,7 @@
+gene,ensembl_id,disease_id,disease_name,overall_score,genetic_association,genetic_literature,literature,affected_pathway,clinical,gnomad_syn_oe,gnomad_mis_oe,gnomad_lof_oe,gnomad_lof_obs_exp
+LRRK2,ENSG00000188906,MONDO_0008199,late-onset Parkinson disease,0.8372,0.9388,0.8334,0.8295,0.0000,0.0000,1.0331,0.9590,0.6709,203/302.6
+LRRK2,ENSG00000188906,MONDO_0005180,Parkinson disease,0.7617,0.8203,0.7295,0.9987,0.5555,0.0000,1.0331,0.9590,0.6709,203/302.6
+LRRK2,ENSG00000188906,MONDO_0017279,young-onset Parkinson disease,0.5895,0.3161,0.8898,0.0415,0.0000,0.0000,1.0331,0.9590,0.6709,203/302.6
+SNCA,ENSG00000145335,MONDO_0008199,late-onset Parkinson disease,0.7894,0.8586,0.8773,0.4743,0.0000,0.0000,1.2640,0.8254,0.3806,7/18.4
+SNCA,ENSG00000145335,MONDO_0017279,young-onset Parkinson disease,0.7729,0.8783,0.8773,0.0886,0.0000,0.0000,1.2640,0.8254,0.3806,7/18.4
+SNCA,ENSG00000145335,MONDO_0005180,Parkinson disease,0.7581,0.9338,0.7836,0.9974,0.0000,0.4906,1.2640,0.8254,0.3806,7/18.4
