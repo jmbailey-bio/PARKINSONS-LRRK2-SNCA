@@ -2,7 +2,7 @@
 
 Passed internal AI review (2026-12-07).
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24923205.svg)](https://doi.org/10.5281/zenodo.24923205)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -16,7 +16,7 @@ Passed internal AI review (2026-12-07).
 
 ## Study Overview & Headline Empirical Findings
 
-This repository archives all reproducible code, live-verified primary datasets, 300-DPI figures, and the compiled translational preprint integrating four orthogonal public biomedical modalities in Parkinson's disease (`LRRK2` and `SNCA`):
+This repository archives all code, live-verified primary datasets, 300-DPI figures, and the compiled translational preprint integrating four orthogonal public biomedical modalities in Parkinson's disease (`LRRK2` and `SNCA`):
 
 1. **Module 1 — Open Targets Genetics, *Cell* 2026 Full-Length `LRRK2` Cryo-EM Switch & Nov–Dec 2026 `α-Synuclein` Fibrils (`pdb_lrrk2_snca_structural_audit.py`):**
    - **Open Targets (`MONDO_0005180`):** `LRRK2` overall `0.7617` (`MONDO_0008199` `0.8372`; gnomAD `LoF o/e = 0.6709`, `203/302.6`) vs. `SNCA` overall `0.7581` (`LoF o/e = 0.3806`, `7/18.4`).
