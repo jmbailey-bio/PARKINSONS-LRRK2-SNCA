@@ -1,5 +1,7 @@
 # LRRK2 ROC-GTPase Allosteric Activation Forensics (*Cell* 2026), α-Synuclein Fibril Polymorph Divergence, Nigrostriatal–Cortical PD Transcriptomics, 39-Quarter FDA FAERS Pharmacovigilance, and CNS-MPO Small-Molecule Hypotheses
 
+Passed internal AI review (2026-12-07).
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PARKINSONS-LRRK2-SNCA/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24923205.svg)](https://doi.org/10.5281/zenodo.24923205)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
